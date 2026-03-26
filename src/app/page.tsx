@@ -44,14 +44,14 @@ export default function LandingPage() {
             description="At Filling Good, we transform every moment into a vibrant bouquet of joy. Hand-crafted, seasonal, and fresh, just for you."
             background={{ variant: "sparkles-gradient" }}
             leftCarouselItems={[
-              { imageSrc: "https://pixabay.com/get/g477991f572afddd3d68971665a0ff51700a59826de27444ba2fdbc2137c6167efdaec3cfc8f0b3e7212211a6e87257f6bf746f26e83e558da81cacda1d5a14fb_1280.jpg" },
-              { imageSrc: "https://pixabay.com/get/ge508a0ff0a09e3686194ff07ffa8ef21bd2632c6afe0ab7ae5704e8ec41d61e881061c4adedc5bfc9524034255d7219ed29a23beea335879b738bc024669440f_1280.jpg" },
-              { imageSrc: "https://pixabay.com/get/g477991f572afddd3d68971665a0ff51700a59826de27444ba2fdbc2137c6167efdaec3cfc8f0b3e7212211a6e87257f6bf746f26e83e558da81cacda1d5a14fb_1280.jpg" }
+              { imageSrc: "https://pixabay.com/get/g477991f572afddd3d68971665a0ff51700a59826de27444ba2fdbc2137c6167efdaec3cfc8f0b3e7212211a6e87257f6bf746f26e83e558da81cacda1d5a14fb_1280.jpg?_wi=1" },
+              { imageSrc: "https://pixabay.com/get/ge508a0ff0a09e3686194ff07ffa8ef21bd2632c6afe0ab7ae5704e8ec41d61e881061c4adedc5bfc9524034255d7219ed29a23beea335879b738bc024669440f_1280.jpg?_wi=1" },
+              { imageSrc: "https://pixabay.com/get/g477991f572afddd3d68971665a0ff51700a59826de27444ba2fdbc2137c6167efdaec3cfc8f0b3e7212211a6e87257f6bf746f26e83e558da81cacda1d5a14fb_1280.jpg?_wi=2" }
             ]}
             rightCarouselItems={[
-              { imageSrc: "https://pixabay.com/get/ge508a0ff0a09e3686194ff07ffa8ef21bd2632c6afe0ab7ae5704e8ec41d61e881061c4adedc5bfc9524034255d7219ed29a23beea335879b738bc024669440f_1280.jpg" },
-              { imageSrc: "https://pixabay.com/get/g477991f572afddd3d68971665a0ff51700a59826de27444ba2fdbc2137c6167efdaec3cfc8f0b3e7212211a6e87257f6bf746f26e83e558da81cacda1d5a14fb_1280.jpg" },
-              { imageSrc: "https://pixabay.com/get/ge508a0ff0a09e3686194ff07ffa8ef21bd2632c6afe0ab7ae5704e8ec41d61e881061c4adedc5bfc9524034255d7219ed29a23beea335879b738bc024669440f_1280.jpg" }
+              { imageSrc: "https://pixabay.com/get/ge508a0ff0a09e3686194ff07ffa8ef21bd2632c6afe0ab7ae5704e8ec41d61e881061c4adedc5bfc9524034255d7219ed29a23beea335879b738bc024669440f_1280.jpg?_wi=2" },
+              { imageSrc: "https://pixabay.com/get/g477991f572afddd3d68971665a0ff51700a59826de27444ba2fdbc2137c6167efdaec3cfc8f0b3e7212211a6e87257f6bf746f26e83e558da81cacda1d5a14fb_1280.jpg?_wi=3" },
+              { imageSrc: "https://pixabay.com/get/ge508a0ff0a09e3686194ff07ffa8ef21bd2632c6afe0ab7ae5704e8ec41d61e881061c4adedc5bfc9524034255d7219ed29a23beea335879b738bc024669440f_1280.jpg?_wi=3" }
             ]}
             tag="Your Local Flower Studio"
           />
