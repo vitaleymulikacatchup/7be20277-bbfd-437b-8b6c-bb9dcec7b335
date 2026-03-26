@@ -4,15 +4,14 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import "@/lib/gsap-setup";
 import { ServiceWrapper } from "@/components/ServiceWrapper";
-import Tag from "@/tag/Tag";
 import { getVisualEditScript } from "@/utils/visual-edit-script";
 import { Libre_Baskerville } from "next/font/google";
 
 
 
 export const metadata: Metadata = {
-  title: 'Filling Good | Flowers Studio',
-  description: 'Luxury flowers and floral arrangements for every occasion. Visit Filling Good to brighten your day.',
+  title: 'Sinno',
+  description: 'Gerra',
   openGraph: {
     "title": "Filling Good | Flowers Studio",
     "description": "Beautiful floral arrangements.",
@@ -40,7 +39,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
         <body className={`${libreBaskerville.variable} ${inter.variable} antialiased`}>
-          <Tag />
+          
           {children}
           <script
               dangerouslySetInnerHTML={{
